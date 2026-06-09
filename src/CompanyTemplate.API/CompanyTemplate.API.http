@@ -1,0 +1,6 @@
+@CompanyTemplate.API_HostAddress = http://localhost:5051
+
+GET {{CompanyTemplate.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

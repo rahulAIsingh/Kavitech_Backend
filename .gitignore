@@ -1,0 +1,30 @@
+## Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio cache and settings
+.vs/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Secrets & Config overrides
+appsettings.Development.json
+usersecrets.json
+*.pem
+*.key
+*.pfx
